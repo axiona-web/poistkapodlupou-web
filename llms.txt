@@ -10,7 +10,7 @@ Výstupy nástrojov sú orientačné a nie sú finančným odporúčaním; záv�
 
 - [S čím vám pomôžeme – audit poistky, poistná udalosť, výpoveď zmluvy](https://poistkapodlupou.sk/nastroje/): Bezplatná pomoc podľa toho, čo riešite: audit poistky, pomocník pri poistnej udalosti, porovnanie zmlúv, otázky k poistným podmienkam, kalkulačka poistnej sumy a výpoveď poistnej zmluvy.
 - [Audit poistky – viete, čo máte v zmluve?](https://poistkapodlupou.sk/audit/): Bezplatná orientačná kontrola poistnej zmluvy: PZP, KASKO, domácnosť, cestovné, zodpovednosť aj životné poistenie. Nahrajte zmluvu alebo vyplňte krátky dotazník.
-- [Poistná udalosť – čo robiť, do kedy nahlásiť, návrh hlásenia](https://poistkapodlupou.sk/poistna-udalost/): Stala sa nehoda, vytopenie či krádež? Zistite podľa zmluvy a podmienok, či je udalosť krytá, do kedy ju nahlásiť a čo si pripraviť. Zadarmo.
+- [Poistná udalosť: postup, lehoty na nahlásenie a pomoc zadarmo](https://poistkapodlupou.sk/poistna-udalost/): Nehoda, vytopenie či krádež? Postup krok za krokom, lehoty na nahlásenie (PZP do 15 dní) a dokedy musí poisťovňa zaplatiť. Overíme aj, či je škoda krytá.
 - [Porovnanie poistných zmlúv – súčasná zmluva vs. nová ponuka](https://poistkapodlupou.sk/porovnanie/): Nahrajte súčasnú zmluvu a novú ponuku. Prehľadne ukážeme rozdiely v krytí, limitoch, spoluúčasti a cene. Zadarmo a nezáväzne.
 - [Opýtajte sa poistných podmienok – čo kryje vaša poisťovňa](https://poistkapodlupou.sk/podmienky/): Kryje PZP sklo? Platí cestovné na lyžovanie? Odpovede priamo zo všeobecných poistných podmienok slovenských poisťovní s odkazom na článok.
 - [Kalkulačka poistnej sumy – nehnuteľnosť a domácnosť bez podpoistenia](https://poistkapodlupou.sk/poistna-suma/): Spočítajte si, na koľko poistiť byt, dom a domácnosť, a zistite, či nie ste podpoistení. Zadarmo, bez registrácie, priamo v prehliadači.
@@ -19,9 +19,9 @@ Výstupy nástrojov sú orientačné a nie sú finančným odporúčaním; záv�
 ## Poistenie a financie
 
 - [Nové poistenie – PZP, KASKO, dom, cestovné, zodpovednosť, životné](https://poistkapodlupou.sk/poistenie/): Prepočítajte si cenu poistenia vo viacerých poisťovniach, alebo nechajte porovnanie na nás. Auto, dom a domácnosť, cestovné, zodpovednosť aj životné poistenie.
-- [Poistenie auta – PZP a KASKO](https://poistkapodlupou.sk/auto/): Prepočítajte PZP a havarijné poistenie (KASKO) a pozrite sa, čo si pri výbere skontrolovať.
-- [Poistenie domu a domácnosti](https://poistkapodlupou.sk/majetok/): Poistenie nehnuteľnosti a domácnosti. Prepočet a na čo myslieť pri výbere krytia.
-- [Cestovné poistenie](https://poistkapodlupou.sk/cestovne/): Cestovné poistenie na dovolenku aj služobnú cestu. Prepočet a čo si overiť pred odchodom.
+- [PZP a havarijné poistenie (KASKO) – prepočet online](https://poistkapodlupou.sk/auto/): Prepočítajte si PZP a KASKO online. Poradíme, čo si pri výbere skontrolovať: limity, spoluúčasť, asistenčné služby a poistenie skla. Konzultácia zadarmo.
+- [Poistenie domu, bytu a domácnosti – prepočet online](https://poistkapodlupou.sk/majetok/): Prepočítajte si poistenie nehnuteľnosti a domácnosti. Na čo myslieť: poistná suma bez podpoistenia, povodeň, vytopenie, krádež a zodpovednosť za škodu.
+- [Cestovné poistenie online – lyžovačka, dovolenka, celoročné](https://poistkapodlupou.sk/cestovne/): Prepočítajte si cestovné poistenie online. Čo si overiť pred cestou: liečebné náklady, zimné športy, záchrana v horách, batožina a storno zájazdu.
 - [Zodpovednosť zamestnanca za škodu](https://poistkapodlupou.sk/zodpovednost/): Poistenie zodpovednosti zamestnanca za škodu. Prepočet, limity, spoluúčasť a výluky.
 - [Životné poistenie – podklady na konzultáciu](https://poistkapodlupou.sk/zivotne/): Pripravte si podklady k životnému poisteniu: krytie, rozpočet a vaša situácia. Ponuku pripravíme na mieru.
 - [Finančné kalkulačky – hypotéka, úver, sporenie, dôchodok](https://poistkapodlupou.sk/kalkulacky/): Porovnanie hypoték, refinancovanie, úverová, sporiaca a dôchodková kalkulačka. Reálne prepočty od Finportalu.
