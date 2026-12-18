@@ -233,7 +233,7 @@ function bindUsageAdmin(){
  const login=document.querySelector('#usage-login');if(!login)return;let token='';const auth=()=>({Authorization:'Bearer '+token});
  const status=document.querySelector('#usage-status'),panel=document.querySelector('#usage-admin');
  const usageEl=document.querySelector('#usage-list'),blockEl=document.querySelector('#block-list'),blockForm=document.querySelector('#block-form'),statsEl=document.querySelector('#usage-stats');
- const TOOL_NAMES={audit:'Audit poistky','audit-otazky':'Otázky k zmluve',podmienky:'Otázky k podmienkam',udalost:'Poistná udalosť',porovnanie:'Porovnanie zmlúv'};
+ const TOOL_NAMES={audit:'Audit poistky','audit-otazky':'Otázky k zmluve',podmienky:'Otázky k podmienkam',udalost:'Poistná udalosť',porovnanie:'Porovnanie zmlúv',kalkulacka:'Kalkulačka životného'};
  const TYPE_NAMES={majetok:'Dom a domácnosť',pzp:'PZP',kasko:'Havarijné',cestovne:'Cestovné',zivotne:'Životné',zodpovednost:'Zodpovednosť'};
  const day=iso=>iso.slice(0,10).split('-').reverse().join('. ');
  const actLine=a=>`${day(a.at)} · <b>${reviewEsc(TOOL_NAMES[a.tool]||a.tool)}</b>${a.type?' · '+reviewEsc(TYPE_NAMES[a.type]||a.type):''}${a.insurer?' · '+reviewEsc(a.insurer):''}${a.detail?' · '+reviewEsc(a.detail):''}${a.n>1?` (${a.n}×)`:''}`;
