@@ -31,5 +31,5 @@ const ROUTE_META = {
   "podpis": ["E-mailový podpis | Poistka pod Lupou", "", "noindex"],
   "gratulacia": ["Všetko najlepšie k narodeninám", "Malé prianie k narodeninám od Alexandry Čurillovej.", "noindex"],
   "audit-pilot": ["Audit – test | Poistka pod Lupou", "", "noindex"],
-  "zivotne-kalkulacka": ["Kalkulačka životného poistenia – test | Poistka pod Lupou", "Orientačné mesačné poistné v siedmich poisťovniach.", "noindex"]
+  "zivotne-kalkulacka": ["Predbežná cena životného poistenia – kalkulačka | Poistka pod Lupou", "Orientačná mesačná cena životného poistenia v siedmich poisťovniach podľa veku a krytia, vrátane krytia hypotéky."]
 };
