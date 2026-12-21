@@ -28,6 +28,7 @@ const ROUTE_META = {
   "podmienky-sprava": ["Knižnica podmienok | Poistka pod Lupou", "", "noindex"],
   "pouzitie-sprava": ["Prehľad použitia | Poistka pod Lupou", "", "noindex"],
   "narodeniny-sprava": ["Narodeniny klientov | Poistka pod Lupou", "", "noindex"],
+  "zivotne-sprava": ["Detailná kalkulačka životného | Poistka pod Lupou", "", "noindex"],
   "podpis": ["E-mailový podpis | Poistka pod Lupou", "", "noindex"],
   "gratulacia": ["Všetko najlepšie k narodeninám", "Malé prianie k narodeninám od Alexandry Čurillovej.", "noindex"],
   "audit-pilot": ["Audit – test | Poistka pod Lupou", "", "noindex"],
