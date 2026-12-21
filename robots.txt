@@ -5,6 +5,7 @@ Disallow: /recenzie-sprava/
 Disallow: /podmienky-sprava/
 Disallow: /pouzitie-sprava/
 Disallow: /narodeniny-sprava/
+Disallow: /zivotne-sprava/
 Disallow: /podpis/
 Disallow: /audit-pilot/
 Disallow: /formular/
